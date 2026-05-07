@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# FAISS / Vector DB
+faiss_index/
+vectorstore/
+
+# Build Files
+dist/
+build/
+
+# Cache
+.cache/
+
+# Temporary Files
+temp/
+tmp/
+
+# CSV Dataset (optional if large/private)
+data/conversations.csv
+
+# HuggingFace cache
+.huggingface/
+
+# Python cache
+.pytest_cache/
+
+# Mac/Linux
+*.swp

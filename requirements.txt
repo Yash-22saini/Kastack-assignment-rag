@@ -1,0 +1,26 @@
+fastapi
+uvicorn
+pandas
+
+# LangChain core
+langchain
+langchain-community
+langchain-core
+
+# Google Gemini
+langchain-google-genai
+
+# Vector DB
+faiss-cpu
+
+# Embeddings
+sentence-transformers
+
+# BM25
+rank-bm25
+
+# Utils
+python-dotenv
+langchain-text-splitters
+langchain-core
+langchain-huggingface
